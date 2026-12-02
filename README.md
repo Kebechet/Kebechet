@@ -22,6 +22,16 @@
 [![GitHub](https://img.shields.io/badge/-Kebechet-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kebechet)
 [![NuGet](https://img.shields.io/badge/NuGet-Kebechet_200k%2B-004880?logo=nuget)](https://www.nuget.org/profiles/Kebechet)
 
+## Work with me
+Available for **Blazor and .NET MAUI Blazor Hybrid projects**, long-term preferred.
+
+- **Blazor since 2021, MAUI Blazor Hybrid since 2022:** at a client I cut page re-renders by 50–85% and fixed flickering and lagging UI components
+- **.NET MAUI contributor:** 8 merged PRs in dotnet/maui, most of them in BlazorWebView
+- **Package author:** the libraries below, 200k+ NuGet downloads
+- **Where and how:** fully remote from Brno, Czechia (CET) · B2B contract (EU invoicing) or employment
+
+💼 [Contact me on LinkedIn →](https://www.linkedin.com/in/samuel-sidor/)
+
 ## Current Projects
 
 * 💳 **[Maui.RevenueCat](https://github.com/Kebechet/Maui.RevenueCat.InAppBilling)** - RevenueCat for .NET MAUI (shared abstraction + Android/iOS bindings) [![Downloads](https://img.shields.io/nuget/dt/Kebechet.Maui.RevenueCat.InAppBilling?logo=nuget&label=&color=004880)](https://www.nuget.org/packages/Kebechet.Maui.RevenueCat.InAppBilling)
