@@ -1,0 +1,38 @@
+name: Update open source contributions
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Count merged pull requests and redraw the tiles
+        run: dotnet run contributions/update-contributions.cs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit the changes
+        run: |
+          git add README.md contributions/tiles
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update the open source contributions"
+          git push
