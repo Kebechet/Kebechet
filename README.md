@@ -93,27 +93,4 @@ Available for **Blazor and .NET MAUI Blazor Hybrid projects**, long-term preferr
   />
 </p>
 
-<p>
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Kebechet&bg_color=0b1220&color=cbd5e1&line=60a5fa&point=22c55e&area=true&area_color=1f2937&hide_border=true"
-    alt="Activity Graph"
-  />
-</p>
-
-<a href="https://github.com/Kebechet/github-readme-stats">
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kebechet&count_private=true&show_icons=true&hide_border=true&card_width=400&bg_color=ffffff00&theme=github_dark">
-		<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Kebechet&count_private=true&show_icons=true&hide_border=true&card_width=400&bg_color=ffffff00">
-		<img alt="Kebechet's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Kebechet&count_private=true&show_icons=true&hide_border=true&card_width=400&bg_color=ffffff00">
-	</picture>
-</a>
-
-<a href="https://github.com/Kebechet/github-readme-stats">
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kebechet&layout=compact&hide_border=true&bg_color=ffffff00&theme=github_dark">
-		<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kebechet&layout=compact&hide_border=true&bg_color=ffffff00">
-		<img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kebechet&layout=compact&hide_border=true&bg_color=ffffff00">
-	</picture>
-</a>
-
 </div>
